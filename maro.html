@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic Carpet Seed Mix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="product-page">
+        <!-- Product Image -->
+        <div class="product-image">
+            <img src="productsimg2.png" alt="Magic Carpet Seed Mix">
+            <span class="web-exclusive">WEB EXCLUSIVE</span>
+        </div>
+
+        <!-- Product Details -->
+        <div class="product-details">
+            <h1 class="product-title">Magic Carpet Seed Mix</h1>
+            <p class="product-tagline">Long Season of Rainbow Color</p>
+
+            <!-- Reviews Section -->
+            <div class="reviews">
+                <span class="stars">⭐⭐⭐⭐</span>
+                <span class="rating">4.0</span>
+                <a href="#" class="write-review">Write a Review</a>
+            </div>
+
+            <!-- Price and Quantity -->
+            <div class="price-box">
+                <p class="price">Pkt of Approx. 300 Seeds for <strong>$2.99</strong></p>
+                <div class="quantity">
+                    <label for="quantity">Quantity:</label>
+                    <button class="quantity-btn" onclick="decrement()">−</button>
+                    <input type="number" id="quantity" value="1" min="1">
+                    <button class="quantity-btn" onclick="increment()">+</button>
+                </div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <!-- Shipping Info -->
+            <div class="shipping-info">
+                <p><strong>Ships Year-round</strong></p>
+                <p class="shipping-restrict">This item cannot ship to: AE AK GU HI PR</p>
+            </div>
+
+            <!-- Product Description -->
+            <div class="product-description">
+                <h2>Product Description</h2>
+                <ul>
+                    <li>Mix of low-growing annuals</li>
+                    <li>Blooms throughout the summer</li>
+                    <li>Attracts pollinators</li>
+                    <li>Can be grown in containers</li>
+                    <li>Deer tend to avoid</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Optional Accessibility -->
+    <div class="accessibility">
+        <span>🔵 Accessibility</span>
+    </div>
+
+    <script>
+        // Quantity Selector Functionality
+        function increment() {
+            const quantity = document.getElementById('quantity');
+            quantity.value = parseInt(quantity.value) + 1;
+        }
+
+        function decrement() {
+            const quantity = document.getElementById('quantity');
+            if (quantity.value > 1) {
+                quantity.value = parseInt(quantity.value) - 1;
+            }
+        }
+    </script>
+</body>
+</html>
